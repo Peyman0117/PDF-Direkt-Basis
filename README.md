@@ -1,75 +1,74 @@
+**English** | [Deutsch](README.de.md)
+
 # PDF Direkt Basis
 
-PDF-Seiten zusammenstellen, scannen, drucken und Passbilder machen, direkt auf dem eigenen PC mit Windows 10 oder 11 (64 Bit). Kostenlos und ohne Konto. Ihre Dateien werden nicht ins Internet geschickt.
+Arrange PDF pages, scan, print and make passport photos, right on your own PC with Windows 10 or 11 (64-bit). Free, no account. Your files are not sent to the internet.
 
-**[Neueste Version herunterladen](https://github.com/Peyman0117/PDF-Direkt-Basis/releases/latest)**
+**[Download the latest version](https://github.com/Peyman0117/PDF-Direkt-Basis/releases/latest)**
 
-![Bereich Seiten: fünf Seiten aus vier PDF-Dateien in einer Übersicht, Seite 3 ist markiert](screenshots/seiten-uebersicht.png)
+The app starts in German. Choose **English** on the start page. Turkish and Russian are included too.
 
-## Neu in 2.3.0
+![Pages: five pages from four PDF files in one overview, page 3 is selected](screenshots/pages-overview.png)
 
-### Hintergrund entfernen
+## New in 2.3.0
 
-Die Person oder der Gegenstand bleibt. Dahinter kommt Weiß, Hellgrau, Hellblau, eine eigene Farbe oder nichts. Reste nimmt ein Pinsel weg, fehlende Stellen holt er zurück. Das geht für Passbilder, ganze Fotos, Seiten und Ebenen.
+### Remove background
 
-![Porträt vor einer Wand mit Regal und Fenster, daneben dasselbe Porträt vor hellblauem Hintergrund](screenshots/hintergrund-entfernen.png)
+The person or object stays. Behind it you put white, light grey, light blue, a colour of your own or nothing. A brush wipes away leftovers and brings back missing parts. It works for passport photos, whole pictures, pages and layers.
 
-Beim ersten Mal lädt die App dafür nach Rückfrage einen Zusatz (42 MB) von GitHub. Danach geht es ohne Internet.
+![Portrait in front of a wall with a shelf and a window, next to it the same portrait on a light blue background](screenshots/remove-background.png)
 
-### Ebenen
+The first time, the app asks before it downloads an add-on (42 MB) from GitHub. After that it works offline.
 
-Bilder und Seiten frei auf ein Blatt legen, zuschneiden und in jedem Winkel drehen. Praktisch für Vorder- und Rückseite eines Ausweises auf einer Seite.
+### Layers
 
-![Vorder- und Rückseite eines Musterausweises liegen als zwei Ebenen auf einem A4-Blatt](screenshots/ebenen.png)
+Place pictures and pages anywhere on a sheet, crop them and turn them to any angle. Handy for putting the front and back of an ID card on one page.
 
-### Scan aufhellen
+![Front and back of a sample card lie as two layers on an A4 sheet](screenshots/layers.png)
 
-Graues Papier wird weiß, Schatten und dunkle Ränder verschwinden, Stempel und Fotos bleiben farbig. Vorher und nachher vergleichen Sie, bevor Sie es übernehmen.
+### Brighten scan
 
-![Fenster Scan aufhellen: links der graue Scan, rechts das Ergebnis mit weißem Papier](screenshots/scan-aufhellen.png)
+Grey paper turns white, shadows and dark edges disappear, stamps and photos stay in colour. You compare before and after, then you decide.
 
-### Außerdem
+![Brighten scan window: the grey scan on the left, the result with white paper on the right](screenshots/brighten-scan.png)
 
-- Foto: frei zuschneiden, Farben automatisch verbessern, Wärme einstellen
-- Aufteilen mit Scheren zwischen den Seiten, Ausgabe als ZIP
-- Scannen: leere Seiten werden erkannt, nach einem Papierstau bleiben die eingelesenen Seiten erhalten
-- Fotos vom Handy über einen QR-Code holen
-- Sprachen: Deutsch, Englisch, Türkisch und Russisch
-- Leisten und Fenster passen jetzt auch auf kleine Laptop-Bildschirme
+### Also new
 
-Alle Änderungen stehen bei den [Releases](https://github.com/Peyman0117/PDF-Direkt-Basis/releases).
+- Photo: crop freely, improve colours automatically, adjust warmth
+- Split a document with scissors between the pages and save the parts as a ZIP file
+- Scanning: blank pages are detected, and pages already scanned are kept after a paper jam
+- Fetch photos from your phone with a QR code
+- Toolbars and windows now fit small laptop screens
 
-## Passbilder drucken
+All changes are listed under [Releases](https://github.com/Peyman0117/PDF-Direkt-Basis/releases) (in German).
 
-Format wählen, Gesicht an der Schablone ausrichten, Druckbogen drucken. Auf ein Fotopapier 10 × 15 cm passen sechs Passbilder mit Schnittmarken.
+## Print passport photos
 
-![Druckbogen mit sechs gleichen Passbildern auf Fotopapier 10 × 15 cm](screenshots/druckbogen.png)
+Choose the size, line up the face with the template, print the sheet. Six passport photos (35 × 45 mm) with cut marks fit on 10 × 15 cm photo paper.
 
-## Rechtsklick im Explorer
+![Print sheet with six identical passport photos on 10 × 15 cm photo paper](screenshots/print-sheet.png)
 
-PDFs oder Bilder markieren, Rechtsklick, „PDF Direkt Basis“: zusammenführen, verkleinern oder umwandeln, ohne die App zu öffnen. Unter Windows 11 steht das Menü unter „Weitere Optionen anzeigen“.
+## Right-click in Explorer
 
-![Rechtsklick-Menü im Explorer mit dem Untermenü PDF Direkt Basis](screenshots/rechtsklick-menue.png)
+Select PDFs or pictures, right-click, choose "PDF Direkt Basis": merge them, make them smaller or convert them without opening the app. In Windows 11 the menu is under "Show more options".
 
-Beim Verkleinern wählen Sie Auflösung und Bildqualität. Die kleinere Kopie liegt im selben Ordner, das Original bleibt erhalten.
+When you make a file smaller, you choose resolution and image quality. The smaller copy is saved in the same folder, the original stays as it is.
 
-<img src="screenshots/verkleinern.png" alt="Fenster Verkleinern mit Auflösung und Bildqualität" width="420">
+## Install
 
-## Installieren
-
-1. Unter **[Releases](https://github.com/Peyman0117/PDF-Direkt-Basis/releases/latest)** die Datei `PDF-Direkt-Basis-Setup-….exe` herunterladen.
-2. Meldet der Browser „wird selten heruntergeladen“: **… → Beibehalten**.
-3. Setup starten. Erscheint „Der Computer wurde durch Windows geschützt“: **Weitere Informationen → Trotzdem ausführen**. Die Meldung kommt, weil das Setup nicht digital signiert ist.
-4. Im Installations-Assistenten „Nur für mich“ übernehmen. Dann sind keine Administratorrechte nötig, auch nicht für Updates.
+1. Open **[Releases](https://github.com/Peyman0117/PDF-Direkt-Basis/releases/latest)** and download `PDF-Direkt-Basis-Setup-….exe`.
+2. If the browser says the file "isn't commonly downloaded": **… → Keep**.
+3. Start the setup. If you see "Windows protected your PC": **More info → Run anyway**. This message appears because the setup is not digitally signed.
+4. In the setup wizard keep "Only for me". Then neither the installation nor updates need administrator rights.
 
 ## Updates
 
-Die installierte App sucht kurz nach dem Start und danach alle sechs Stunden nach neuen Versionen und lädt sie im Hintergrund. Installiert wird nach „Jetzt neu starten“ oder beim nächsten Schließen.
+The installed app looks for new versions shortly after it starts and every six hours after that, and downloads them in the background. It installs them when you click "Restart now" or the next time you close the app.
 
-## Quellcode und freie Software
+## Source code and open-source software
 
-Hier liegen die Beschreibung und die Downloads. Der Quellcode der App ist nicht veröffentlicht.
+This repository holds the description and the downloads. The source code of the app is not published.
 
-Die App benutzt freie Software, zum Beispiel [PDFium](https://pdfium.googlesource.com/pdfium/) für die Seitenvorschau und [ONNX Runtime](https://onnxruntime.ai) für „Hintergrund entfernen“. Die Hinweise zu den Lizenzen werden mit der App installiert, im Ordner `resources\licenses`.
+The app uses open-source software, for example [PDFium](https://pdfium.googlesource.com/pdfium/) for page previews and [ONNX Runtime](https://onnxruntime.ai) for "Remove background". The licence notes are installed with the app, in the folder `resources\licenses`.
 
-Die Dokumente, Ausweise und Personen in den Bildern sind erfunden und gezeichnet.
+The documents, cards and people in the pictures are invented and drawn.
